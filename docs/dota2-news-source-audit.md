@@ -12,6 +12,7 @@
 | Esports.gg | `403` on `/news/dota-2/` | No article API verified | Unconfirmed; investigate only through normal public endpoints |
 | Dot Esports | `403` on `/dota-2` | No article API verified | Unconfirmed; investigate only through normal public endpoints |
 | EsportNow | `200` on Dota 2 news page and article pages | Main sitemap contains Dota 2 article URLs; news sitemap is empty | Technically promising; obtain permission before automated extraction/reposting |
+| Hawk.live | Previously confirmed technically accessible | No standalone public Terms of Service / content-reuse license confirmed in this review | Technically approved; legal permission pending |
 
 A `403` from Source Checker means that the tested request was denied. It does **not** prove that the website is offline or that no public API exists.
 
@@ -124,14 +125,51 @@ Contact identified during the review: `Business@esportnow.gg`.
 
 ---
 
+## 5. Hawk.live
+
+### Pages and contact details reviewed
+
+- Website: https://hawk.live/
+- Privacy Policy: https://hawk.live/privacy-policy/
+- About: https://hawk.live/about/
+
+### Findings
+
+- Hawk.live had previously been confirmed as technically accessible during the source checks. This audit update does not repeat that technical test.
+- The website provides a Privacy Policy, but a standalone Terms of Service / Terms & Conditions document was not located in this review.
+- The Privacy Policy concerns the handling of visitor/user information. It is **not** a license to extract, translate, republish, or redistribute editorial content.
+- The About page identifies Hawk Live LLC and describes its Dota 2 news coverage. That description does not itself grant republication rights.
+- Contact addresses identified on the site's pages:
+  - Support: `support@hawk.live`
+  - Advertising / partnerships: `adv@hawk.live`
+
+### Assessment
+
+No explicit public permission or license for automated news extraction and Telegram republication was confirmed. The absence of a clearly located Terms page must not be interpreted as permission.
+
+Before RSSBot integration, request written confirmation covering:
+
+1. Automated retrieval of headlines and short summaries.
+2. AI-assisted translation into Persian.
+3. Republishing translated summaries in a Telegram channel.
+4. Linking to the canonical article and crediting Hawk.live.
+5. Any restrictions on frequency, attribution, commercial use, images, or excerpt length.
+
+Until written approval is received, do not treat Hawk.live as legally cleared for automated reposting. Do not reproduce full articles or images unless explicitly licensed.
+
+**Status:** `TECHNICALLY ACCESSIBLE / PERMISSION NOT CONFIRMED`
+
+---
+
 ## RSSBot integration decision
 
-Do not add any of these four sources to production RSSBot yet.
+Do not add any source to production RSSBot solely because its pages are technically fetchable.
 
-1. **EsportNow:** retain as the leading technical candidate, pending written permission and a final check of what fields may be reused.
-2. **EGamersWorld:** do not integrate unless the publisher grants permission and provides an approved access method that works without reusing a personal browser session.
-3. **Esports.gg:** leave unconfirmed; only the tested page's `403` is known.
-4. **Dot Esports:** leave unconfirmed; only the tested page's `403` is known.
+1. **EsportNow:** retain as a strong technical candidate, pending written permission and a final check of what fields may be reused.
+2. **Hawk.live:** technically accessible, but obtain written permission or clear published reuse terms before automated extraction and Telegram reposting.
+3. **EGamersWorld:** do not integrate unless the publisher grants permission and provides an approved access method that works without reusing a personal browser session.
+4. **Esports.gg:** leave unconfirmed; only the tested page's `403` is known.
+5. **Dot Esports:** leave unconfirmed; only the tested page's `403` is known.
 
 If permission is granted, prefer the narrowest approved data scope: headline, publication date, a short permitted summary, canonical article URL, and source attribution. Do not republish full article text or images unless explicitly licensed.
 
