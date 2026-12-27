@@ -1,0 +1,938 @@
+<html lang="en" prefix="og: https://ogp.me/ns#">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=1, shrink-to-fit=no">
+    <title>Dota 2 News — Escorenews</title>
+    <meta name="description" content="Latest %g% news" />
+    <meta name="keywords" content="game, online, team, news, tournament, player, dota 2" />
+        <meta property="og:title" content="Dota 2 News — Escorenews" />
+<meta property="twitter:title" content="Dota 2 News — Escorenews" />
+<meta property="og:description" content="Latest %g% news" />
+<meta property="twitter:description" content="Latest %g% news" />
+
+                <link rel="canonical" href="https://escorenews.com/en/dota-2/news" />
+                                    <link rel="alternate" type="text/html" hreflang="en-us" href="https://escorenews.com/en/dota-2/news" title="English (US)" />
+                <link rel="alternate" type="text/html" hreflang="ru" href="https://escorenews.com/ru/dota-2/news" title="Русский" />
+                <link rel="alternate" type="text/html" hreflang="pt" href="https://escorenews.com/pt/dota-2/news" title="Português" />
+                <link rel="alternate" type="text/html" hreflang="zh" href="https://escorenews.com/zh/dota-2/news" title="简体中文" />
+                <link rel="alternate" type="text/html" hreflang="x-default" href="https://escorenews.com/en/dota-2/news" />
+                        
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css?family=Roboto:400,300,700&subset=latin,cyrillic" rel="stylesheet" type="text/css">
+
+    <link rel="icon" type="image/png" href="/img/favicon32.png">
+
+    <link href="/css/app.css?v=12" rel="stylesheet">
+    <link href="/css/darktheme.css" rel="stylesheet">
+
+    <script src="/js/jquery.min.js"></script>
+    <script src="/js/popper.min.js"></script>
+    <script src="/js/bootstrap1.min.js"></script>
+    <script src="/js/jquery.overlayScrollbars.min.js"></script>
+    
+    <script async>
+    jQuery(function($) {
+        $.getJSON('/inc/csrf').then(function(json) {
+            $('<meta>')
+            .attr('name', "csrf-param")
+            .attr('content', json.param)
+            .appendTo('head');
+
+            $('<meta>')
+            .attr('name', 'csrf-token')
+            .attr('content', json.token)
+            .appendTo('head');
+        });
+    });
+</script>    
+      <!-- Google Tag Manager -->
+  <script>
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-58TZ8FX');
+  </script>
+  <!-- End Google Tag Manager -->
+      <!-- Yandex.Metrika counter -->
+    <script async type="text/javascript" >
+        (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+                m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+        (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+        ym(57616462, "init", {
+            clickmap:true,
+            trackLinks:true,
+            accurateTrackBounce:true,
+            webvisor:true
+        });
+    </script>
+    <noscript><div><img src="https://mc.yandex.ru/watch/57616462" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+  <!-- /Yandex.Metrika counter -->
+    <script async type="text/javascript">
+        var click_tracker_block = [];
+        $(document).ready(function(){
+            register_yaadstrackers()
+        });
+        function register_yaadstrackers() {
+            if ($('.yaadstracker').length) {
+                $(document).scroll(function(){
+                    checkPosition();
+                });
+                checkPosition();
+                $(window).resize(function(){
+                    checkPosition();
+                });
+                checkClick();
+            }
+        }
+        function checkPosition() {
+            var windowPosition = {
+                top: window.pageYOffset,
+                left: window.pageXOffset,
+                right: window.pageXOffset + document.documentElement.clientWidth,
+                bottom: window.pageYOffset + document.documentElement.clientHeight
+            };
+            $('.yaadstracker').each(function(){
+                var el = $(this).attr('id');
+                if (tracker_block.indexOf(el) < 0) {
+                    var target = document.querySelector('#'+el);
+                    var targetPosition = {
+                        top: window.pageYOffset + target.getBoundingClientRect().top,
+                        left: window.pageXOffset + target.getBoundingClientRect().left,
+                        right: window.pageXOffset + target.getBoundingClientRect().right,
+                        bottom: window.pageYOffset + target.getBoundingClientRect().bottom
+                    };
+                    if (targetPosition.bottom >= windowPosition.top && targetPosition.top <= windowPosition.bottom && targetPosition.right >= windowPosition.left && targetPosition.left <= windowPosition.right) {
+                        var display = $(this).is(':visible');
+                        if (display) {
+                            // console.log('ok ('+display+'):'+el);
+                            tracker_block.push(el);
+                            ym(57616462,'reachGoal',el);
+                            var onDisplayUrl = $(this).attr('data-on-display-url');
+                            if (onDisplayUrl !== undefined) {
+                                track(onDisplayUrl);
+                            }
+                        }
+                    }
+                }
+            });
+        }
+        function checkClick() {
+            $('.yaadstracker').on('click', function() {
+                sharedYMClick(this);
+            });
+        }
+        function sharedYMClick(t) {
+            var el = $(t).attr('id');
+            if (click_tracker_block.indexOf(el) < 0) {
+                click_tracker_block.push(el);
+                ym(57616462,'reachGoal',el+'_click');
+                console.log('click', el);
+                var onClickUrl = $(t).attr('data-on-click-url');
+                if (onClickUrl !== undefined) {
+                    track(onClickUrl);
+                }
+            }
+        }
+        function track(link) {
+            var url = new URL(link);
+            var replace = JSON.parse(`{"[RANDOM]": ${Math.floor(Math.random() * Math.pow(10, 15))} }`);
+            url.searchParams.forEach(function (value, name) {
+                if (value[0] == '[') {
+                    if (replace.hasOwnProperty(value)) {
+                        url.searchParams.set(name, replace[value]);
+                    } else {
+                        url.searchParams.delete(name);
+                    }
+                }
+            });
+            $.ajax({
+                type: "GET",
+                url: url.href
+            });
+        }
+    </script>
+</head>
+<body class="">
+              <!-- Google Tag Manager (noscript) -->
+    <noscript>
+      <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-58TZ8FX" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+  <!-- End Google Tag Manager (noscript) -->
+    <div class="wrap">
+                    <aside class="sidebar" id="sidebar">
+    <div id="aside-closer" class="sidebarOpener"></div>
+    <div class="scroller">
+        <div id="mobile-menu-holder"></div>
+                    <nav class="gamenav">
+                <a data-test-id="gamenav-item-dota-2" href="/en/dota-2" class="g582 gl"><span>Dota 2</span></a>
+                                                            <a data-test-id="gamenav-item-dota-2" href="/en/dota-2/news" class="gl news active"><span>News</span></a>
+                                            <a data-test-id="gamenav-item-dota-2" href="/en/dota-2/bets" class="gl bets"><span>Bets and predictions</span></a>
+                                            <a data-test-id="gamenav-item-dota-2" href="/en/dota-2/matches" class="gl matches"><span>Matches</span></a>
+                                            <a data-test-id="gamenav-item-dota-2" href="/en/dota-2/tournaments" class="gl tournaments"><span>Events</span></a>
+                                            <a data-test-id="gamenav-item-dota-2" href="/en/dota-2/team" class="gl team"><span>Teams</span></a>
+                                            <a data-test-id="gamenav-item-dota-2" href="/en/dota-2/player" class="gl player"><span>Players</span></a>
+                                                </nav>
+                    </div>
+</aside>    <main class="news_list" id="bmain">
+                <div class="container">
+            <div class="row">
+                <div class="center col-lg-8 col-xl-8">
+                    <section class="mainNews">
+                        <div class="hblock">
+                            <h1>Dota 2 News</h1><b></b>
+                        </div>
+                        <div id="mobile-filter-holder"></div>
+                        <div id="news_s_loader">
+                            <div id="news_s">
+                                                                                                                                                        <article class="nb">
+                                                <i class="sct" data-format="%h%:%i%" datetime="2026-12-27 10:14:00">10:14</i>
+                                                <b><a href="/en/dota-2">Dota 2</a></b>
+                                                                                                <a href="/en/dota-2/news/83741-valve-begins-lifting-bans-of-innocent-players-how-to-remove-false-vac-ban-in-dota-2">Valve begins lifting bans of innocent players. How to remove false VAC ban in Dota 2</a>
+                                                                                                <!--<div class="mCom"><u></u>:</div>-->
+                                            </article>
+                                                                                    <article class="nb bolded">
+                                                <i class="sct" data-format="%h%:%i%" datetime="2026-12-24 12:32:00">12:32</i>
+                                                <b><a href="/en/dota-2">Dota 2</a></b>
+                                                                                                <a href="/en/dota-2/news/83672-valve-starts-handing-out-permanent-bans-to-dota-2-dupe-bug-abusers-and-cheaters-after-patching-gold-exploits">Valve starts handing out permanent bans to Dota 2 dupe bug abusers and cheaters after patching gold exploits</a>
+                                                                                                <!--<div class="mCom"><u></u>:</div>-->
+                                            </article>
+                                                                                    <article class="nb bolded">
+                                                <i class="sct" data-format="%h%:%i%" datetime="2026-12-24 10:23:00">10:23</i>
+                                                <b><a href="/en/dota-2">Dota 2</a></b>
+                                                                                                <a href="/en/dota-2/news/83654-how-to-get-divine-augments-from-rubick-in-midway-of-madness-secret-augment-tier-guide-in-dota-2">How to get Divine augments from Rubick in Midway of Madness. Secret augment tier guide in Dota 2</a>
+                                                                                                <!--<div class="mCom"><u></u>:</div>-->
+                                            </article>
+                                                                                    <article class="nb">
+                                                <i class="sct" data-format="%h%:%i%" datetime="2026-12-23 09:50:00">09:50</i>
+                                                <b><a href="/en/dota-2">Dota 2</a></b>
+                                                                                                <a href="/en/dota-2/news/83639-saksa-takes-two-month-break-from-dota-2-after-becoming-father">Saksa takes two-month break from Dota 2 after becoming father</a>
+                                                                                                <!--<div class="mCom"><u></u>:</div>-->
+                                            </article>
+                                                                                    <article class="nb bolded">
+                                                <i class="sct" data-format="%h%:%i%" datetime="2026-12-22 08:52:00">08:52</i>
+                                                <b><a href="/en/dota-2">Dota 2</a></b>
+                                                                                                <a href="/en/dota-2/news/83335-in-depth-guide-for-winning-puppet-king-difficulty-for-midway-of-madness-best-upgrades-itemization-tips-and-boss-strategies-to-earn-cosmic-baby-roshan">In-depth guide for winning Puppet King difficulty for Midway of Madness: best upgrades, itemization tips, and boss strategies to earn Cosmic Baby Roshan</a>
+                                                                                                <!--<div class="mCom"><u></u>:</div>-->
+                                            </article>
+                                                                                    <article class="nb">
+                                                <i class="sct" data-format="%h%:%i%" datetime="2026-12-12 11:59:00">11:59</i>
+                                                <b><a href="/en/dota-2">Dota 2</a></b>
+                                                                                                <a href="/en/dota-2/news/83387-yatoro-becomes-first-dota-2-player-to-win-in-the-game-awards-12-year-history">Yatoro becomes first Dota 2 player to win in The Game Awards' 12-year history</a>
+                                                                                                <!--<div class="mCom"><u></u>:</div>-->
+                                            </article>
+                                                                                    <article class="nb bolded">
+                                                <i class="sct" data-format="%h%:%i%" datetime="2026-12-10 17:14:00">17:14</i>
+                                                <b><a href="/en/dota-2">Dota 2</a></b>
+                                                                                                <a href="/en/dota-2/news/83354-bex-bogg-dota-2-guide-how-madness-works-best-item-build-skill-order-and-how-to-win">Bex & Bogg Dota 2 guide: How Madness works, best item build, skill order, and how to win</a>
+                                                                                                <!--<div class="mCom"><u></u>:</div>-->
+                                            </article>
+                                                                                    <article class="nb">
+                                                <i class="sct" data-format="%h%:%i%" datetime="2026-12-10 14:12:00">14:12</i>
+                                                <b><a href="/en/dota-2">Dota 2</a></b>
+                                                                                                <a href="/en/dota-2/news/83349-bex-bogg-starts-with-the-lowest-winrate-across-all-heroes-in-immortal-ranked-in-dota-2">Bex & Bogg starts with the lowest winrate across all heroes in Immortal ranked in Dota 2</a>
+                                                                                                <!--<div class="mCom"><u></u>:</div>-->
+                                            </article>
+                                                                                    <article class="nb bolded">
+                                                <i class="sct" data-format="%h%:%i%" datetime="2026-12-10 12:24:00">12:24</i>
+                                                <b><a href="/en/dota-2">Dota 2</a></b>
+                                                                                                <a href="/en/dota-2/news/83345-new-antique-recipes-added-to-midway-of-madness-in-bex-bogg-update-patch-notes-in-dota-2">New Antique recipes added to Midway of Madness in Bex & Bogg update patch notes in Dota 2</a>
+                                                                                                <!--<div class="mCom"><u></u>:</div>-->
+                                            </article>
+                                                                                    <article class="nb bolded">
+                                                <i class="sct" data-format="%h%:%i%" datetime="2026-12-10 11:09:00">11:09</i>
+                                                <b><a href="/en/dota-2">Dota 2</a></b>
+                                                                                                <a href="/en/dota-2/news/83343-how-to-unlock-secret-aghanim-boss-fight-in-midway-of-madness-guide-how-to-reach-secret-room-and-get-voice-line-rewards-for-hidden-achievements">How to unlock secret Aghanim boss fight in Midway of Madness guide. How to reach secret room and get voice line rewards for hidden achievements</a>
+                                                                                                <!--<div class="mCom"><u></u>:</div>-->
+                                            </article>
+                                                                                    <article class="nb bolded">
+                                                <i class="sct" data-format="%h%:%i%" datetime="2026-12-10 09:49:00">09:49</i>
+                                                <b><a href="/en/dota-2">Dota 2</a></b>
+                                                                                                <a href="/en/dota-2/news/83341-how-to-get-new-ringmaster-immortal-set-in-the-midway-of-madness-how-to-unlock-cosmic-king-and-puppet-king-skins-in-dota-2">How to get new Ringmaster Immortal set in The Midway of Madness. How to unlock Cosmic King and Puppet King skins in Dota 2</a>
+                                                                                                <!--<div class="mCom"><u></u>:</div>-->
+                                            </article>
+                                                                                    <article class="nb bolded">
+                                                <i class="sct" data-format="%h%:%i%" datetime="2026-12-10 09:00:00">09:00</i>
+                                                <b><a href="/en/dota-2">Dota 2</a></b>
+                                                                                                <a href="/en/dota-2/news/83181-list-of-all-antique-items-in-the-midway-madness-all-secret-item-upgrade-recipes-and-heroes-that-can-build-them-in-new-pve-event-in-dota-2">List of all antique items in The Midway Madness. All secret item upgrade recipes and heroes that can build them in new PvE event in Dota 2</a>
+                                                                                                <!--<div class="mCom"><u></u>:</div>-->
+                                            </article>
+                                                                                    <article class="nb bolded">
+                                                <i class="sct" data-format="%h%:%i%" datetime="2026-12-10 00:00:00">00:00</i>
+                                                <b><a href="/en/dota-2">Dota 2</a></b>
+                                                                                                <a href="/en/dota-2/news/83334-how-the-new-madness-mechanic-works-in-dota-2-bex-bogg-s-passive-innate-ability-and-its-counters-explained">How the new Madness mechanic works in Dota 2: Bex & Bogg's passive innate ability and its counters explained</a>
+                                                                                                <!--<div class="mCom"><u></u>:</div>-->
+                                            </article>
+                                                                                    <article class="nb bolded">
+                                                <i class="sct" data-format="%h%:%i%" datetime="2026-12-09 23:08:00">23:08</i>
+                                                <b><a href="/en/dota-2">Dota 2</a></b>
+                                                                                                <a href="/en/dota-2/news/83333-midway-madness-harlequin-and-insanity-difficulties-unlocked-11-heroes-added-to-event-s-roster">Midway Madness' Harlequin and Insanity difficulties unlocked, 11 heroes added to event's roster</a>
+                                                                                                <!--<div class="mCom"><u></u>:</div>-->
+                                            </article>
+                                                                                    <article class="nb bolded">
+                                                <i class="sct" data-format="%h%:%i%" datetime="2026-12-09 22:23:00">22:23</i>
+                                                <b><a href="/en/dota-2">Dota 2</a></b>
+                                                                                                <a href="/en/dota-2/news/83330-bex-and-bogg-duo-added-to-dota-2-as-a-new-hero-with-unique-madness-mechanic">Bex and Bogg duo added to Dota 2 as a new hero with unique Madness mechanic</a>
+                                                                                                <!--<div class="mCom"><u></u>:</div>-->
+                                            </article>
+                                                                                    <article class="nb bolded">
+                                                <i class="sct" data-format="%h%:%i%" datetime="2026-12-09 10:01:00">10:01</i>
+                                                <b><a href="/en/dota-2">Dota 2</a></b>
+                                                                                                <a href="/en/dota-2/news/83307-who-are-nine-hidden-heroes-in-midway-of-madness-when-new-heroes-unlock-in-dota-2-pve-mode">Who are nine hidden heroes in Midway of Madness. When new heroes unlock in Dota 2 PvE mode</a>
+                                                                                                <!--<div class="mCom"><u></u>:</div>-->
+                                            </article>
+                                                                                    <article class="nb bolded">
+                                                <i class="sct" data-format="%h%:%i%" datetime="2026-12-09 09:01:00">09:01</i>
+                                                <b><a href="/en/dota-2">Dota 2</a></b>
+                                                                                                <a href="/en/dota-2/news/83304-when-will-difficulty-4-unlock-in-midway-of-madness-leaks-of-harlequin-release-date-for-pve-dota-2-event">When will Difficulty 4 unlock in Midway of Madness? Leaks of Harlequin+ release date for PvE Dota 2 event</a>
+                                                                                                <!--<div class="mCom"><u></u>:</div>-->
+                                            </article>
+                                                                                    <article class="nb bolded">
+                                                <i class="sct" data-format="%h%:%i%" datetime="2026-12-08 18:18:00">18:18</i>
+                                                <b><a href="/en/dota-2">Dota 2</a></b>
+                                                <span class="badge badge-3">Rumors</span>                                                <a href="/en/dota-2/news/83291-misha-puppey-to-build-team-with-satanic-collapse-and-zai-as-position-4">Misha: Puppey to build team with Satanic, Collapse, and zai as position 4</a>
+                                                                                                <!--<div class="mCom"><u></u>:</div>-->
+                                            </article>
+                                                                                    <article class="nb bolded">
+                                                <i class="sct" data-format="%h%:%i%" datetime="2026-12-08 12:47:00">12:47</i>
+                                                <b><a href="/en/dota-2">Dota 2</a></b>
+                                                                                                <a href="/en/dota-2/news/83281-how-to-unlock-cosmic-chaos-baby-roshan-in-midway-of-madness-in-dota-2-what-are-achievement-conditions-for-a-legendary-courier-in-dark-carnival">How to unlock Cosmic Chaos Baby Roshan in Midway of Madness in Dota 2. What are achievement conditions for a Legendary courier in Dark Carnival</a>
+                                                                                                <!--<div class="mCom"><u></u>:</div>-->
+                                            </article>
+                                                                                    <article class="nb bolded">
+                                                <i class="sct" data-format="%h%:%i%" datetime="2026-12-08 09:04:00">09:04</i>
+                                                <b><a href="/en/dota-2">Dota 2</a></b>
+                                                                                                <a href="/en/dota-2/news/83278-valve-unlocks-chamber-of-summoning-and-fixes-midway-of-madness-cog-rewards-on-higher-difficulties-in-dota-2">Valve unlocks Chamber of Summoning and fixes Midway of Madness cog rewards on higher difficulties in Dota 2</a>
+                                                                                                <!--<div class="mCom"><u></u>:</div>-->
+                                            </article>
+                                                                                    <article class="nb bolded">
+                                                <i class="sct" data-format="%h%:%i%" datetime="2026-12-03 17:37:00">17:37</i>
+                                                <b><a href="/en/dota-2">Dota 2</a></b>
+                                                                                                <a href="/en/dota-2/news/83171-how-to-fix-being-stuck-on-endless-confirming-match-in-the-midway-madness-event-and-regular-dota-2-matchmaking">How to fix being stuck on endless confirming match in The Midway Madness event and regular Dota 2 matchmaking</a>
+                                                                                                <!--<div class="mCom"><u></u>:</div>-->
+                                            </article>
+                                                                                    <article class="nb bolded">
+                                                <i class="sct" data-format="%h%:%i%" datetime="2026-12-03 16:18:00">16:18</i>
+                                                <b><a href="/en/dota-2">Dota 2</a></b>
+                                                                                                <a href="/en/dota-2/news/83168-the-midway-madness-basics-guide-how-to-play-and-win-most-broken-heroes-and-combos-who-to-unlock-and-best-ways-to-earn-cogs">The Midway Madness basics guide: How to play and win, most broken heroes and combos, who to unlock and best ways to earn cogs</a>
+                                                                                                <!--<div class="mCom"><u></u>:</div>-->
+                                            </article>
+                                                                                    <article class="nb bolded">
+                                                <i class="sct" data-format="%h%:%i%" datetime="2026-12-03 11:07:00">11:07</i>
+                                                <b><a href="/en/dota-2">Dota 2</a></b>
+                                                                                                <a href="/en/dota-2/news/83152-when-will-next-stage-of-the-midway-of-madness-unlock-what-is-the-summoning-in-dark-carnival-act-2">When will next stage of The Midway of Madness unlock. What is "The Summoning" in  Dark Carnival Act 2</a>
+                                                                                                <!--<div class="mCom"><u></u>:</div>-->
+                                            </article>
+                                                                                    <article class="nb">
+                                                <i class="sct" data-format="%h%:%i%" datetime="2026-12-03 09:50:00">09:50</i>
+                                                <b><a href="/en/dota-2">Dota 2</a></b>
+                                                <span class="badge badge-3">Rumors</span>                                                <a href="/en/dota-2/news/83149-new-leaks-about-dota-2-hero-bogg-blob-tied-to-bex-are-discovered-in-dark-carnival-act-2-files">New leaks about Dota 2 hero Bogg/Blob tied to Bex are discovered in Dark Carnival Act 2 files</a>
+                                                                                                <!--<div class="mCom"><u></u>:</div>-->
+                                            </article>
+                                                                                    <article class="nb bolded">
+                                                <i class="sct" data-format="%h%:%i%" datetime="2026-12-03 01:21:00">01:21</i>
+                                                <b><a href="/en/dota-2">Dota 2</a></b>
+                                                                                                <a href="/en/dota-2/news/83145-all-sets-from-dark-carnival-s-act-2-cosmic-chaos-and-how-to-get-them">All sets from Dark Carnival's Act 2, Cosmic Chaos, and how to get them</a>
+                                                                                                <!--<div class="mCom"><u></u>:</div>-->
+                                            </article>
+                                                                                                                                        </div>
+                        </div>
+                    </section>
+                    <nav class="nav-pager" id="pages_s" data-start="1" data-count="4"></nav>
+                                    </div>
+                <div class="rcol col-lg-4 col-xl-4">
+                    <div class="hblock">
+                        <h2>News Search</h2><b></b>
+                    </div>
+                    <div class="filter" id="filter">
+                        <div class="searcher">
+                            <input data-test-id="search-title-item" type="text" class="form-control mfilter" rel="t" data-block="news_s" data-del="" data-upd="" value="" placeholder="Search by text" autocomplete="off">
+                            <a href="javascript:;" class="go" onclick="filter('t',0)"></a>
+                        </div>
+                        <div class="dropdown d-light">
+                            <button class="btn btn-sm dropdown-toggle btn-block" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" id="bgame"><span>Game</span><b>Dota 2</b></button>
+                            <div class="dropdown-menu mfilter" aria-labelledby="bgame" rel="game" data-del="event,team,player" data-upd="event,team,player">
+                                                                    <a class="dropdown-item active" href="javascript:;" rel="582" data-eng="dota-2" onclick="filter('game',582)"><u class="gl gl582"></u>Dota 2</a>
+                                                                    <a class="dropdown-item" href="javascript:;" rel="704" data-eng="csgo" onclick="filter('game',704)"><u class="gl gl704"></u>CS 2</a>
+                                                                    <a class="dropdown-item" href="javascript:;" rel="313" data-eng="lol" onclick="filter('game',313)"><u class="gl gl313"></u>LoL</a>
+                                                                    <a class="dropdown-item" href="javascript:;" rel="100" data-eng="pubg" onclick="filter('game',100)"><u class="gl gl100"></u>PUBG</a>
+                                                                    <a class="dropdown-item" href="javascript:;" rel="755" data-eng="hearthstone" onclick="filter('game',755)"><u class="gl gl755"></u>Hearthstone</a>
+                                                                    <a class="dropdown-item" href="javascript:;" rel="800" data-eng="overwatch" onclick="filter('game',800)"><u class="gl gl800"></u>Overwatch</a>
+                                                                    <a class="dropdown-item" href="javascript:;" rel="200" data-eng="valorant" onclick="filter('game',200)"><u class="gl gl200"></u>Valorant</a>
+                                                                    <a class="dropdown-item" href="javascript:;" rel="300" data-eng="fortnite" onclick="filter('game',300)"><u class="gl gl300"></u>Fortnite</a>
+                                                                    <a class="dropdown-item" href="javascript:;" rel="600" data-eng="r6" onclick="filter('game',600)"><u class="gl gl600"></u>Rainbow Six</a>
+                                                            </div>
+                        </div>
+                        <div class="dropdown d-light">
+                            <button class="btn btn-sm dropdown-toggle btn-block" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" id="bevent" rel="0"><span>Event</span><b></b></button>
+                            <div class="dropdown-menu" aria-labelledby="bevent">
+                                <div class="dropdown-form">
+                                    <input type="text" class="form-control flist" rel="event" placeholder="Search by Title" autocomplete="off">
+                                </div>
+                                <div class="mfilter" rel="event" data-del="" data-upd="" id="fevent">
+                                                                            <a class="dropdown-item" href="javascript:;" rel="11260" onclick="filter('event',11260)">
+                                            <u class="gl gl582"></u>
+                                            <span class="tourNemaIco">
+                                                <picture>
+                                                                                                            <source srcset="/media/event/_30/e11260.webp, /media/event/_60/e11260.webp 2x" type="image/webp">
+                                                        <source srcset="/media/event/_30/e11260.png, /media/event/_60/e11260.png 2x">
+                                                        <img loading="lazy" src="/media/event/_30/e11260.png">
+                                                                                                    </picture>
+                                                <span>EPL Masters IV</span>
+                                            </span>
+                                        </a>
+                                                                            <a class="dropdown-item" href="javascript:;" rel="11279" onclick="filter('event',11279)">
+                                            <u class="gl gl582"></u>
+                                            <span class="tourNemaIco">
+                                                <picture>
+                                                                                                            <source srcset="/media/event/_30/e11279.webp, /media/event/_60/e11279.webp 2x" type="image/webp">
+                                                        <source srcset="/media/event/_30/e11279.png, /media/event/_60/e11279.png 2x">
+                                                        <img loading="lazy" src="/media/event/_30/e11279.png">
+                                                                                                    </picture>
+                                                <span>WSS S5</span>
+                                            </span>
+                                        </a>
+                                                                            <a class="dropdown-item" href="javascript:;" rel="11267" onclick="filter('event',11267)">
+                                            <u class="gl gl582"></u>
+                                            <span class="tourNemaIco">
+                                                <picture>
+                                                                                                            <source srcset="/media/event/_30/e11267.webp, /media/event/_60/e11267.webp 2x" type="image/webp">
+                                                        <source srcset="/media/event/_30/e11267.png, /media/event/_60/e11267.png 2x">
+                                                        <img loading="lazy" src="/media/event/_30/e11267.png">
+                                                                                                    </picture>
+                                                <span>CIS Battle S5</span>
+                                            </span>
+                                        </a>
+                                                                            <a class="dropdown-item" href="javascript:;" rel="11236" onclick="filter('event',11236)">
+                                            <u class="gl gl582"></u>
+                                            <span class="tourNemaIco">
+                                                <picture>
+                                                                                                            <source srcset="/media/event/_30/e11236.webp, /media/event/_60/e11236.webp 2x" type="image/webp">
+                                                        <source srcset="/media/event/_30/e11236.png, /media/event/_60/e11236.png 2x">
+                                                        <img loading="lazy" src="/media/event/_30/e11236.png">
+                                                                                                    </picture>
+                                                <span>ESL Challenger CN S4</span>
+                                            </span>
+                                        </a>
+                                                                            <a class="dropdown-item" href="javascript:;" rel="11261" onclick="filter('event',11261)">
+                                            <u class="gl gl582"></u>
+                                            <span class="tourNemaIco">
+                                                <picture>
+                                                                                                            <source srcset="/media/event/_30/e11261.webp, /media/event/_60/e11261.webp 2x" type="image/webp">
+                                                        <source srcset="/media/event/_30/e11261.png, /media/event/_60/e11261.png 2x">
+                                                        <img loading="lazy" src="/media/event/_30/e11261.png">
+                                                                                                    </picture>
+                                                <span>EPL World SEA S21</span>
+                                            </span>
+                                        </a>
+                                                                    </div>
+                            </div>
+                        </div>
+                        <div class="dropdown d-light">
+                            <button class="btn btn-sm dropdown-toggle btn-block" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" id="bteam" rel="0"><span>Team</span><b></b></button>
+                            <div class="dropdown-menu" aria-labelledby="bteam">
+                                <div class="dropdown-form">
+                                    <input type="text" class="form-control flist" rel="team" placeholder="Search by Title" autocomplete="off">
+                                </div>
+                                <div class="mfilter" rel="team" data-del="" data-upd="" id="fteam">
+                                                                            <a class="dropdown-item" href="javascript:;" rel="4186" data-eng="yellow-submarine" onclick="filter('team',4186)">
+                                            <u class="gl gl582"></u>
+                                            <span class="teamNameIco">
+                                                <picture>
+                                                                                                            <source srcset="/media/logo/_30/t4186.webp, /media/logo/_60/t4186.webp 2x" type="image/webp">
+                                                        <source srcset="/media/logo/_30/t4186.png, /media/logo/_60/t4186.png 2x">
+                                                        <img loading="lazy" src="/media/logo/_30/t4186.png">
+                                                                                                    </picture>
+                                                <span>YeS / Yellow Submarine</span>
+                                            </span>
+                                        </a>
+                                                                            <a class="dropdown-item" href="javascript:;" rel="16" data-eng="navi" onclick="filter('team',16)">
+                                            <u class="gl gl582"></u>
+                                            <span class="teamNameIco">
+                                                <picture>
+                                                                                                            <source srcset="/media/logo/_30/t16.webp, /media/logo/_60/t16.webp 2x" type="image/webp">
+                                                        <source srcset="/media/logo/_30/t16.png, /media/logo/_60/t16.png 2x">
+                                                        <img loading="lazy" src="/media/logo/_30/t16.png">
+                                                                                                    </picture>
+                                                <span>NAVI / Natus Vincere</span>
+                                            </span>
+                                        </a>
+                                                                            <a class="dropdown-item" href="javascript:;" rel="95737" data-eng="legion-ru" onclick="filter('team',95737)">
+                                            <u class="gl gl582"></u>
+                                            <span class="teamNameIco">
+                                                <picture>
+                                                                                                            <source srcset="/media/logo/_30/t95737.webp, /media/logo/_60/t95737.webp 2x" type="image/webp">
+                                                        <source srcset="/media/logo/_30/t95737.png, /media/logo/_60/t95737.png 2x">
+                                                        <img loading="lazy" src="/media/logo/_30/t95737.png">
+                                                                                                    </picture>
+                                                <span>Legion / Team Legion</span>
+                                            </span>
+                                        </a>
+                                                                            <a class="dropdown-item" href="javascript:;" rel="106903" data-eng="rise-sea" onclick="filter('team',106903)">
+                                            <u class="gl gl582"></u>
+                                            <span class="teamNameIco">
+                                                <picture>
+                                                                                                            <source srcset="/media/logo/_30/t106903.webp, /media/logo/_60/t106903.webp 2x" type="image/webp">
+                                                        <source srcset="/media/logo/_30/t106903.png, /media/logo/_60/t106903.png 2x">
+                                                        <img loading="lazy" src="/media/logo/_30/t106903.png">
+                                                                                                    </picture>
+                                                <span>RISE</span>
+                                            </span>
+                                        </a>
+                                                                            <a class="dropdown-item" href="javascript:;" rel="98105" data-eng="kalmychata" onclick="filter('team',98105)">
+                                            <u class="gl gl582"></u>
+                                            <span class="teamNameIco">
+                                                <picture>
+                                                                                                            <source srcset="/media/logo/_30/t98105.webp, /media/logo/_60/t98105.webp 2x" type="image/webp">
+                                                        <source srcset="/media/logo/_30/t98105.png, /media/logo/_60/t98105.png 2x">
+                                                        <img loading="lazy" src="/media/logo/_30/t98105.png">
+                                                                                                    </picture>
+                                                <span>kalm / Kalmychata</span>
+                                            </span>
+                                        </a>
+                                                                    </div>
+                            </div>
+                        </div>
+                        <div class="dropdown d-light">
+                            <button class="btn btn-sm dropdown-toggle btn-block" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" id="bplayer"><span>Player</span><b></b></button>
+                            <div class="dropdown-menu" aria-labelledby="bplayer">
+                                <div class="dropdown-form">
+                                    <input type="text" class="form-control flist" rel="player" placeholder="Search by Name" autocomplete="off">
+                                </div>
+                                <div class="mfilter" rel="player" data-del="" data-upd="" id="fplayer">
+                                                                            <a class="dropdown-item" href="javascript:;" rel="68181" data-eng="shigetsu" onclick="filter('player',68181)">
+                                            <u class="gl gl582"></u>
+                                            <span class="teamNameIco">
+                                                                                                    <picture>
+                                                        <source srcset="/media/logo/_30/t4186.webp, /media/logo/_60/t4186.webp 2x" type="image/webp">
+                                                        <source srcset="/media/logo/_30/t4186.png, /media/logo/_60/t4186.png 2x">
+                                                        <img loading="lazy" src="/media/logo/_30/t4186.png">
+                                                    </picture>
+                                                                                                <span>Shigetsu / Maksim Popadinec</span>
+                                            </span>
+                                        </a>
+                                                                            <a class="dropdown-item" href="javascript:;" rel="136284" data-eng="rincyq" onclick="filter('player',136284)">
+                                            <u class="gl gl582"></u>
+                                            <span class="teamNameIco">
+                                                                                                    <picture>
+                                                        <source srcset="/media/logo/_30/t103897.webp, /media/logo/_60/t103897.webp 2x" type="image/webp">
+                                                        <source srcset="/media/logo/_30/t103897.png, /media/logo/_60/t103897.png 2x">
+                                                        <img loading="lazy" src="/media/logo/_30/t103897.png">
+                                                    </picture>
+                                                                                                <span>rincyq / Denys Bohushev</span>
+                                            </span>
+                                        </a>
+                                                                            <a class="dropdown-item" href="javascript:;" rel="108822" data-eng="codex" onclick="filter('player',108822)">
+                                            <u class="gl gl582"></u>
+                                            <span class="teamNameIco">
+                                                                                                    <picture>
+                                                        <source srcset="/media/logo/_30/t98962.webp, /media/logo/_60/t98962.webp 2x" type="image/webp">
+                                                        <source srcset="/media/logo/_30/t98962.png, /media/logo/_60/t98962.png 2x">
+                                                        <img loading="lazy" src="/media/logo/_30/t98962.png">
+                                                    </picture>
+                                                                                                <span>ChodeX / Danilo Popovic</span>
+                                            </span>
+                                        </a>
+                                                                            <a class="dropdown-item" href="javascript:;" rel="99005" data-eng="nandedota" onclick="filter('player',99005)">
+                                            <u class="gl gl582"></u>
+                                            <span class="teamNameIco">
+                                                                                                    <picture>
+                                                        <source srcset="/media/logo/_30/t106894.webp, /media/logo/_60/t106894.webp 2x" type="image/webp">
+                                                        <source srcset="/media/logo/_30/t106894.png, /media/logo/_60/t106894.png 2x">
+                                                        <img loading="lazy" src="/media/logo/_30/t106894.png">
+                                                    </picture>
+                                                                                                <span>Nande / Lasha Narsia</span>
+                                            </span>
+                                        </a>
+                                                                            <a class="dropdown-item" href="javascript:;" rel="24980" data-eng="ghost-cn" onclick="filter('player',24980)">
+                                            <u class="gl gl582"></u>
+                                            <span class="teamNameIco">
+                                                                                                    <picture>
+                                                        <source srcset="/media/logo/_30/t106903.webp, /media/logo/_60/t106903.webp 2x" type="image/webp">
+                                                        <source srcset="/media/logo/_30/t106903.png, /media/logo/_60/t106903.png 2x">
+                                                        <img loading="lazy" src="/media/logo/_30/t106903.png">
+                                                    </picture>
+                                                                                                <span>Ghost / Daniel Chan Kok Hong</span>
+                                            </span>
+                                        </a>
+                                                                    </div>
+                            </div>
+                        </div>
+                    </div>
+                                                                                    <div class="newsCards">
+            <article>
+            <a href="/en/dota-2/article/83654-how-to-get-divine-augments-from-rubick-in-midway-of-madness-secret-augment-tier-guide-in-dota-2" style="background-image: url(/media/news/_468/n83654.jpeg)">
+                <b>How to get Divine augments from Rubick in Midway of Madness. Secret augment tier guide in Dota 2<s>Dota 2</s><!--<u>0</u>--></b>
+                            </a>
+        </article>
+            <article>
+            <a href="/en/dota-2/article/83335-in-depth-guide-for-winning-puppet-king-difficulty-for-midway-of-madness-best-upgrades-itemization-tips-and-boss-strategies-to-earn-cosmic-baby-roshan" style="background-image: url(/media/news/_468/n83335.jpeg)">
+                <b>In-depth guide for winning Puppet King difficulty for Midway of Madness: best upgrades, itemization tips, and boss strategies to earn Cosmic Baby Roshan<s>Dota 2</s><!--<u>0</u>--></b>
+                            </a>
+        </article>
+    </div>                                    </div>
+            </div>
+        </div>
+    </main>
+    </div>
+    <footer class="footer">
+        <div class="bcsc">
+            <ol id="breadcumbs" class="breadcrumb hidden-xs" itemscope itemtype="https://schema.org/BreadcrumbList">
+                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><a itemprop="item" href="/en"><span itemprop="name">Home</span></a><meta itemprop="position" content="1" /></li>
+                                                                                                                                    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><a title="Dota 2" itemprop="item" href="/en/dota-2"><span itemprop="name">Dota 2</span></a><meta itemprop="position" content="2" /></li>
+                                                                                                                        <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem" class="last-breadcrumb"><span class="last-breadcrumb" itemprop="name">News</span><meta itemprop="position" content="3" /></li>
+                                                                        </ol>
+            <div class="f-soc">
+                <a class="soclink" href="https://vk.com/escorenews" target="_blank"><i class="fab fa-vk"></i></a>
+                <!--<a class="soclink" href="#" target="_blank"><i class="fab fa-facebook"></i></a>-->
+                <!--<a class="soclink" href="https://twitter.com/escorenews" target="_blank"><i class="fab fa-twitter"></i></a>-->
+            </div>
+        </div>
+        <div class="d-flex fc">
+            <div class="f-copy">
+                <img src="/img/logo_f.svg" alt="escorenews logo">
+                <copy></copy>
+            </div>
+            <ul class="f-menu"><li><a href="/en/about">About</a></li><li><a href="/en/ads">Ads</a></li></ul>
+            <div class="age">
+                <span>The site is intended for persons not younger than 18 years old</span><b>18+</b>
+            </div>
+            <!--<div class="f-text">
+              <div>
+                IS OPERATED BY
+              </div>
+            </div> -->
+        </div>
+    </footer>
+    <header>
+        <nav class="navbar fixed-top navbar-expand-lg navbar-dark bg-dark">
+            <div class="lefter">
+                <button class="navbar-toggler sidebarOpener" type="button" id="sidebarOpener" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <a class="navbar-brand logo" href="/en" id="site-logo">
+                    <img src="/img/logo.svg" alt="Escorenews.com logo">
+                </a>
+                <div class="navbarOpener" id="navbarOpener">
+                    <ul class="navbar-nav mainMenu">
+                        <li class="nav-item"><a data-test-id="nav-item-news" class="nav-link" href="/en/news">News</a></li>
+                        <li class="nav-item"><a data-test-id="nav-item-article" class="nav-link" href="/en/article">Articles</a></li>
+                        <li class="nav-item"><a data-test-id="nav-item-article" class="nav-link" href="/en/bets">Bets and predictions</a></li>
+                        <li class="nav-item"><a data-test-id="nav-item-matches" class="nav-link" href="/en/matches">Matches</a></li>
+                    </ul>
+                    <ul class="navbar-nav mr-auto">
+                                                                                                                        <li class="nav-item active">
+                                        <a data-test-id="nav-game-item-dota-2" class="nav-link" href="/en/dota-2">Dota 2 <span class="sr-only">(current)</span></a>
+                                    </li>
+                                                                                                                                <li class="nav-item">
+                                        <a data-test-id="nav-game-item-csgo" class="nav-link" href="/en/csgo">CS 2 <span class="sr-only">(current)</span></a>
+                                    </li>
+                                                                                                                                <li class="nav-item">
+                                        <a data-test-id="nav-game-item-lol" class="nav-link" href="/en/lol">LoL <span class="sr-only">(current)</span></a>
+                                    </li>
+                                                                                                                                <li class="nav-item">
+                                        <a data-test-id="nav-game-item-pubg" class="nav-link" href="/en/pubg">PUBG <span class="sr-only">(current)</span></a>
+                                    </li>
+                                                                                                            <li class="nav-item dropdown dropgames">
+                            <a class="nav-link dropdown-toggle active" data-test-id="nav-game-item-all" href="javascript:;" id="navbarDropdown" data-test-id="nav-bar-toggle" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">all</a>
+                            <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown">
+                                                                                                            <a data-test-id="nav-game-item-dota-2" class="dropdown-item" href="/en/dota-2">Dota 2</a>
+                                                                                                                                                <a data-test-id="nav-game-item-csgo" class="dropdown-item" href="/en/csgo">CS 2</a>
+                                                                                                                                                <a data-test-id="nav-game-item-lol" class="dropdown-item" href="/en/lol">LoL</a>
+                                                                                                                                                <a data-test-id="nav-game-item-pubg" class="dropdown-item" href="/en/pubg">PUBG</a>
+                                                                                                                                                <a data-test-id="nav-game-item-hearthstone" class="dropdown-item" href="/en/hearthstone">Hearthstone</a>
+                                                                                                                                                <a data-test-id="nav-game-item-overwatch" class="dropdown-item" href="/en/overwatch">Overwatch</a>
+                                                                                                                                                <a data-test-id="nav-game-item-valorant" class="dropdown-item" href="/en/valorant">Valorant</a>
+                                                                                                                                                <a data-test-id="nav-game-item-fortnite" class="dropdown-item" href="/en/fortnite">Fortnite</a>
+                                                                                                                                                <a data-test-id="nav-game-item-r6" class="dropdown-item" href="/en/r6">Rainbow Six</a>
+                                                                                                </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div id="navbarCollapse">
+                <div class="barAccount">
+                    
+                                        
+                                        
+                    <div class="bar-icon dropdown">
+                        <button class="bar-btn" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true" title="Поиск"><i class="fa fa-search"></i></button>
+                        <div class="dropdown-menu" x-placement="bottom-start" style="position: absolute; will-change: transform; top: 0px; left: 0px; transform: translate3d(0px, 32px, 0px);">
+                            <div class="dropdown-form">
+                                <input id="esnms" type="text" class="form-control flist" placeholder="Поиск по названию" autocomplete="off">
+                            </div>
+                            <div class="srch-filter">
+                                <span>Поиск по турнирам, командам, игрокам</span>
+                                <ul class="nav nav-pills" id="esnmst">
+                                    <li class="nav-item"><a class="nav-link active" rel="search" href="javascript:;" onclick="esnmst('search')">All</a></li>
+                                    <li class="nav-item"><a class="nav-link" rel="team" href="javascript:;" onclick="esnmst('team')"><i class="icon-teams"></i></a></li>
+                                    <li class="nav-item"><a class="nav-link" rel="player" href="javascript:;" onclick="esnmst('player')"><i class="icon-player"></i></a></li>
+                                    <li class="nav-item"><a class="nav-link" rel="event" href="javascript:;" onclick="esnmst('event')"><i class="icon-event"></i></a></li>
+                                </ul>
+                            </div>
+                            <div class="mfilter search-list" id="esnmsb"></div>
+                        </div>
+                    </div>
+                    <div class="dropers">
+                        <div class="s-lang">
+                            <div class="dropdown">
+                                <a class="dla link dropdown-toggle" id="ddlang" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true"><span>en</span></a>
+                                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="ddlang">
+                                                                            <a href="/ru/dota-2/news" class="dropdown-item">Русский</a>
+                                        <a href="/en/dota-2/news" class="active dropdown-item">English</a>
+                                        <a href="/zh/dota-2/news" class="dropdown-item">简体中文</a>
+                                                                    </div>
+                            </div>
+                        </div>
+                        <div class="s-time">
+                            <div class="dropdown">
+                                <a class="sub link dropdown-toggle twolines" id="ddtime" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true"><span id="utime"></span></a>
+                                <div class="dropdown-menu dropdown-menu-right timezone" aria-labelledby="ddtime"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="loginPill">
+                            <div><a href="/en/login" rel="nofollow" class="link loglink"><span>Login</span></a></div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+            <div class="modal fade" id="wms" tabindex="-1" role="dialog">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content"></div>
+        </div>
+    </div>
+    <script>
+        var lang = 'en';
+                    var tz = 210;
+                var stime = 1798404992;
+        var elapsed = 0;
+        var tzcheck = 0;
+        var i18n = {
+            'date':'y,m,w,d,h,min,sec,ago,today,yesterday,now'.split(','),
+            'month':'January,February,March,April,May,June,July,August,September,October,November,December'.split(','),
+            'month2':'January,February,March,April,May,June,July,August,September,October,November,December'.split(','),
+            'timezone':[{"t":"UTC -12:00","s":"","d":"-720"},{"t":"UTC -11:00","s":"","d":"-660"},{"t":"UTC -10:00","s":"","d":"-600"},{"t":"UTC -9:00","s":"","d":"-540"},{"t":"UTC -8:00","s":"PST","d":"-480"},{"t":"UTC -7:00","s":"PDT","d":"-420"},{"t":"UTC -6:00","s":"CST","d":"-360"},{"t":"UTC -5:00","s":"EST","d":"-300"},{"t":"UTC -4:00","s":"EDT","d":"-240"},{"t":"UTC -3:30","s":"","d":"-210"},{"t":"UTC -3:00","s":"CLST","d":"-180"},{"t":"UTC -2:00","s":"","d":"-120"},{"t":"UTC -1:00","s":"","d":"-60"},{"t":"UTC +0:00","s":"","d":"0"},{"t":"UTC +1:00","s":"CET","d":"60"},{"t":"UTC +2:00","s":"CEST","d":"120"},{"t":"UTC +3:00","s":"EEST","d":"180"},{"t":"UTC +3:30","s":"","d":"210"},{"t":"UTC +4:00","s":"","d":"240"},{"t":"UTC +4:30","s":"","d":"270"},{"t":"UTC +5:00","s":"","d":"300"},{"t":"UTC +5:30","s":"","d":"330"},{"t":"UTC +6:00","s":"","d":"360"},{"t":"UTC +7:00","s":"","d":"420"},{"t":"UTC +8:00","s":"SGT","d":"480"},{"t":"UTC +9:00","s":"","d":"540"},{"t":"UTC +9:30","s":"","d":"570"},{"t":"UTC +10:00","s":"","d":"600"},{"t":"UTC +11:00","s":"","d":"660"},{"t":"UTC +12:00","s":"","d":"720"}],
+            'date_format_notime':'%m% %j%, %y%',
+            'date_format_noday':'%ms% %y%',
+            'money_format':'M,K'.split(','),
+            'dist_format':'km,m'.split(',')
+        };
+        var trsl = {"bread_home":"Home","min_age":"The site is intended for persons not younger than 18 years old","menu_bottom":"<li><a href=\"\/en\/about\">About<\/a><\/li><li><a href=\"\/en\/ads\">Ads<\/a><\/li>","menu_main":"Go to main page","news_latest":"Latest %g% News","news_latest_e":"%g% Events News","news_latest_f":"%t% News","news_all":"All News","news_0":"Esports","news_main":"Games and Esports News","news_nol":"Sorry, there is no news for selected language","matches":"Matches","events":"Events","event":"Event","stage":"Stage","round":"Round","tab":"Playday","games":"Games","game":"Game","teams":"Teams","team":"Team","players":"Players","player":"Player","news":"News","article":"Articles","bets":"Bets and predictions","highlights":"Highlights","video":"Videos","save":"Save","login":"Login","reg":"Sign up","date_format":"%ms% %j%, %y%, %h%:%i%","date_format_notime":"%m% %j%, %y%","date_format_notime_ms":"%ms% %j%, %y%","date_format_noday":"%ms% %y%","date_format_noyear":"%ms% %j%","date_format_full":"%m% %j%, %y%, %h%:%i% %tz%","search_by_title":"Search by Title","search_by_name":"Search by Name","country":"Country","place":"place","page":"page","exit":"Logout","time":"Time","all":"all","other":"other","on":"on","at":"at","newsrid":{"1":"Important","2":"Video","3":"Rumors","4":"Interview","5":"Photo","6":"Exclusive"},"newstags":{"1":"Interview"},"matches_all":"all matches","matches_no":"No matches today","other_games":"Other games","gpt_about_1":"* this description is based on data from the Escorenews database","gpt_about_2":"* only data from the Escorenews database was used for the description","meta_news":{"meta_title":["Games and Esports News","News","%g% News"],"meta_description":"Latest %g% news","meta_keywords":"game, online, team, news, tournament, player"},"meta_article":{"meta_title":["Games and Esports Articles","Articles","%g% Articles"],"meta_description":"Interesting articles about %g%","meta_keywords":"game, online, team, news, article, tournament, player"},"meta_bets":{"meta_title":["Games and Esports Bets and predictions","Bets, predictions","%g2% Bets and predictions"],"meta_description":"Interesting bets and predictions about %g%","meta_keywords":"game, online, team, news, article, tournament, player, bets, predictions"},"news_h1":"Dota 2 News","article_h1":["Games and Esports Articles","%t% Articles","%e% Articles","%p% Articles as part of %t%"],"bets_h1":["Games and Esports Bets and predictions","%t2% Bets and predictions","%e% Bets and predictions","%p% Bets and predictions as part of %t2%"],"news_tag":"%t% News","news_filter":"News Search","article_filter":"Articles Search","bets_filter":"Bets Search","news_no":"News not found","article_no":"Articles not found","news_other":"Other News","article_other":"Other Articles","search_by_text":"Search by text","tags":"Tags","source":"Source","source_pic":"Cover","ntype":"News Type","ntypes":{"1":"Transfers"},"stage_caption":"Standings","content_block":"Content is not available. We apologize for the inconvenience."};
+        var games = {"582":{"id":582,"eng":"dota-2","pid":0,"title":"Dota 2","is_menu":"1","is_teams":"1"},"704":{"id":704,"eng":"csgo","pid":0,"title":"CS 2","is_menu":"1","is_teams":"1"},"313":{"id":313,"eng":"lol","pid":0,"title":"LoL","is_menu":"1","is_teams":"1"},"100":{"id":100,"eng":"pubg","pid":0,"title":"PUBG","is_menu":"1","is_teams":"1"},"755":{"id":755,"eng":"hearthstone","pid":0,"title":"Hearthstone","is_menu":"1","is_teams":"0"},"800":{"id":800,"eng":"overwatch","pid":0,"title":"Overwatch","is_menu":"1","is_teams":"1"},"200":{"id":200,"eng":"valorant","pid":0,"title":"Valorant","is_menu":"1","is_teams":"1"},"300":{"id":300,"eng":"fortnite","pid":0,"title":"Fortnite","is_menu":"1","is_teams":"0"},"600":{"id":600,"eng":"r6","pid":0,"title":"Rainbow Six","is_menu":"1","is_teams":"1"}};
+        var fgames = '';
+                    var game = games[582];
+                $(document).ready(function(){
+            $('copy').text('© ' + new Date().getFullYear() + ' Escorenews.com')
+            menuToAside();
+            $('.sidebarOpener').on('click', function() {
+                $('body').toggleClass('hidesidebar'); 
+            });
+            $('#esnms').on('keydown', function(e) {
+                if (ctrl.indexOf(e.which) !== -1) {
+                    return;
+                }
+                $('#esnmsb').addClass('loading');
+            });
+            $('#esnms').on('keyup', delay(function (e) {
+                if ((!$(this).val() && !last_search) || (last_search && last_search == $(this).val())) {
+                    $('#esnmsb').removeClass('loading');
+                    return;
+                }
+                last_search = $(this).val();
+                var index = $('#esnmst a.active').attr('rel');
+                esnms(index, last_search);
+            }, 1000));
+        });
+        function esnms(index, txt) {
+            if (txt != '') {
+                $.ajax({'url':'/get/list.php', 'data':{'index':index,'game_id':(game.id ? game.id : 0),'title':txt,'lang':lang}}).done(function(data){
+                    $('#esnmsb').removeClass('loading');
+                    var type = '';
+                    var html = '';
+                    for(var i in data) {
+                        if (data[i].type != type) {
+                            type = data[i].type;
+                            html += '<b>'+trsl[type]+'</b>';
+                        }
+                        if (['team','event','player'].indexOf(data[i].type) > -1) {
+                            html += filter_data_row(data[i].type, data[i], 0, 1, 'esnmsb');
+                        } else if (['news','article'].indexOf(data[i].type) > -1) {
+                            html += '<a class="dropdown-item" rel="'+data[i].id+'" data-eng="" href="/'+lang+(data[i].game_id > 0 ? '/'+games[data[i].game_id].eng : '')+'/'+data[i].type+'/'+data[i].id+'-'+data[i].eng+'">'+(data[i].game_id > 0 ? '<u class="gl gl'+data[i].game_id+'"></u>' : '')+'<span>'+data[i].title+'</span></a>';
+                        }
+                    }
+                    $('#esnmsb').html(html);
+                });
+            } else {
+                $('#esnmsb').removeClass('loading');
+                $('#esnmsb').html('');
+            }
+        }
+        function esnmst(index) {
+            $('#esnmst a').removeClass('active');
+            $('#esnmst a[rel='+index+']').addClass('active');
+            var txt = $('#esnms').val();
+            esnms(index, txt);
+        }
+        function menuToAside() {
+            if ($(window).width() < 992) {
+                $('#navbarOpener').insertAfter('#mobile-menu-holder');
+                var gameName = $('.mr-auto').find('.active').find('a').html();
+                $('#navbarDropdown').html(gameName);
+                $('#navbarOpener').css('display','block');
+                $('#navbarOpener').animate({'opacity':1});
+            } else {
+                $('#navbarOpener').css('display','flex');
+                $('#navbarOpener').animate({'opacity':1});
+                $('#navbarOpener').insertAfter('#site-logo');
+            }
+        }
+    </script>
+    <script type="text/javascript" src="/js/func.min.js?v=2.7"></script>
+        <script>
+        var trsl = {"bread_home":"Home","min_age":"The site is intended for persons not younger than 18 years old","menu_bottom":"<li><a href=\"\/en\/about\">About<\/a><\/li><li><a href=\"\/en\/ads\">Ads<\/a><\/li>","menu_main":"Go to main page","news_latest":"Latest %g% News","news_latest_e":"%g% Events News","news_latest_f":"%t% News","news_all":"All News","news_0":"Esports","news_main":"Games and Esports News","news_nol":"Sorry, there is no news for selected language","matches":"Matches","events":"Events","event":"Event","stage":"Stage","round":"Round","tab":"Playday","games":"Games","game":"Game","teams":"Teams","team":"Team","players":"Players","player":"Player","news":"News","article":"Articles","bets":"Bets and predictions","highlights":"Highlights","video":"Videos","save":"Save","login":"Login","reg":"Sign up","date_format":"%ms% %j%, %y%, %h%:%i%","date_format_notime":"%m% %j%, %y%","date_format_notime_ms":"%ms% %j%, %y%","date_format_noday":"%ms% %y%","date_format_noyear":"%ms% %j%","date_format_full":"%m% %j%, %y%, %h%:%i% %tz%","search_by_title":"Search by Title","search_by_name":"Search by Name","country":"Country","place":"place","page":"page","exit":"Logout","time":"Time","all":"all","other":"other","on":"on","at":"at","newsrid":{"1":"Important","2":"Video","3":"Rumors","4":"Interview","5":"Photo","6":"Exclusive"},"newstags":{"1":"Interview"},"matches_all":"all matches","matches_no":"No matches today","other_games":"Other games","gpt_about_1":"* this description is based on data from the Escorenews database","gpt_about_2":"* only data from the Escorenews database was used for the description","meta_news":{"meta_title":["Games and Esports News","News","%g% News"],"meta_description":"Latest %g% news","meta_keywords":"game, online, team, news, tournament, player"},"meta_article":{"meta_title":["Games and Esports Articles","Articles","%g% Articles"],"meta_description":"Interesting articles about %g%","meta_keywords":"game, online, team, news, article, tournament, player"},"meta_bets":{"meta_title":["Games and Esports Bets and predictions","Bets, predictions","%g2% Bets and predictions"],"meta_description":"Interesting bets and predictions about %g%","meta_keywords":"game, online, team, news, article, tournament, player, bets, predictions"},"news_h1":"Dota 2 News","article_h1":["Games and Esports Articles","%t% Articles","%e% Articles","%p% Articles as part of %t%"],"bets_h1":["Games and Esports Bets and predictions","%t2% Bets and predictions","%e% Bets and predictions","%p% Bets and predictions as part of %t2%"],"news_tag":"%t% News","news_filter":"News Search","article_filter":"Articles Search","bets_filter":"Bets Search","news_no":"News not found","article_no":"Articles not found","news_other":"Other News","article_other":"Other Articles","search_by_text":"Search by text","tags":"Tags","source":"Source","source_pic":"Cover","ntype":"News Type","ntypes":{"1":"Transfers"},"stage_caption":"Standings","content_block":"Content is not available. We apologize for the inconvenience."};
+        var f = {"t":"","game":{"id":582,"eng":"dota-2","pid":0,"title":"Dota 2","is_menu":"1","is_teams":"1"},"event":{"id":0,"title":""},"team":{"id":0,"title":""},"player":{"id":0,"title":""},"games":{"id":0,"title":""},"genre":{"id":0,"title":""},"rf":1};
+        last_search = f.t;
+        function filter(name, id) {
+            $('#news_s').addClass('loading');
+            filter_del(name);
+            filter_select(name, id);
+            var upd = $('#filter .mfilter[rel="'+name+'"]').attr('data-upd').split(',');
+            var data = {};
+            var url = {};
+            $('#filter .mfilter').each(function(){
+                var f = filter_val($(this));
+                if (f.val != '') {
+                    data[f.rel] = f.val;
+                    url[f.rel] = f.eng;
+                    $('#b'+f.rel+' b').html(f.title.join(', '));
+                }
+            });
+            newurl('news', url, 1);
+            $.ajax({'url':'/get/data.php', 'data':{'rid':'news', 'ajax':'block_news_s', 'data':{'lang':lang,'games':fgames,'get':data,'upd':upd}}}).done(function(news){
+                news = news.s;
+                if (news.rf == 1) {
+                    $('#bmain').removeClass('news_list_word').addClass('news_list');
+                } else {
+                    $('#bmain').removeClass('news_list').addClass('news_list_word');
+                }
+                if (news.rows.length > 0) {
+                    $('#news_s').html(rows(news.rows,news.rf));
+                } else {
+                    $('#news_s').html('<div class="nodata">'+trsl.news_no+'</div>');
+                }
+                $('#news_s').removeClass('loading');
+                if (news.data != undefined) {
+                    filter_data(news.data);
+                }
+                $('#pages_s').attr('data-start',1);
+                $('#pages_s').attr('data-count',news.pages.count);
+                pages('news','s');
+                convert_time();
+                news_dates(news.rf);
+            });
+        }
+        function rows(rows, rf) {
+            var html = '<div id="news_s">';
+            for(var i in rows) {
+                html += row(rows[i], rf);
+            }
+            html += '</div>';
+            return html;
+        }
+        function row(i, rf) {
+            if (rf == 1) {
+                var html = '<article class="nb'+(i.type != '0' ? ' bolded' : '')+'"><i class="sct" data-format="%h%:%i%" datetime="'+i.date+'"></i><b>'+(i.game_id > 0 ? '<a href="/'+lang+'/'+games[i.game_id].eng+'">'+games[i.game_id].title+'</a>' : trsl.games)+'</b>'+(i.rid > 0 ? '<span class="badge badge-'+i.rid+'">'+trsl.newsrid[i.rid]+'</span>' : '')+'<a href="/'+lang+(i.game_id > 0 ? '/'+games[i.game_id].eng : '')+(i.is_bet == 1 ? '/bets' : '/news')+'/'+i.id+'-'+i.eng+'">'+i.title+'</a>'+(i.ckol > 0 ? '<u>'+i.ckol+'</u>' : '')+'</article>';
+            } else {
+                var html = '<article class="nb nb2">'+(i.game_id > 0 ? '<b class="game-ico"><i class="gl gl'+i.game_id+'"></i></b>' : '')+'<div class="txt"><a class="title" href="/'+lang+(i.game_id > 0 ? '/'+games[i.game_id].eng : '')+(i.is_bet == 1 ? '/bets' : '/news')+'/'+i.id+'-'+i.eng+'">'+i.title+'</a><div class="date sct" data-format="" datetime="'+i.date+'"></div><p>'+i.descr+'</p></div></article>';
+            }
+            return html;
+        }
+        function news_dates(rf) {
+            if (rf == 2) {
+                return;
+            }
+            var prev_day = 0;
+            $('#news_s i.sct').each(function(){
+                var dt = unixtime($(this).attr('datetime'));
+                if (dt > 0) {
+                    var ut = dt + utime;
+                    var data = new Date(ut*1000);
+                    var day = data.getUTCDate();
+                    if (!prev_day || day != prev_day) {
+                        var ca = $(this).closest('article.nb');
+                        $(ca).before('<h4 class="sct" data-format="">'+dt+'</h4>');
+                        $(ca).css({'border-top':'none'});
+                        prev_day = day;
+                    }
+                }
+            });
+            convert_time();
+        }
+        $(document).on('click', '#pages_s a', function(e) {
+            e.preventDefault();
+            var s = $(this).attr('rel')-0;
+            page('news', 's', s);
+        });
+        $(document).ready(function(){
+            $('.dropdown').on('shown.bs.dropdown', function () { 
+                var i = $(this).find('input');
+                if (i != undefined) {
+                    i.focus();
+                }
+            });
+            pages('news','s');
+            news_dates(f.rf);
+            if (f.event.id && !$('#fevent a[rel="'+f.event.id+'"]').length) {
+                $('#fevent').append(filter_data_row('event',f.event,1));
+            }
+            if (f.team.id && !$('#fteam a[rel="'+f.team.id+'"]').length) {
+                $('#fteam').append(filter_data_row('team',f.team, 1));
+            }
+            if (f.player.id && !$('#fplayer a[rel="'+f.player.id+'"]').length) {
+                $('#fplayer').append(filter_data_row('player',f.player,1));
+            }
+        });
+        arr_listener = function(e) {
+            if ([37,39].indexOf(e.which) !== -1) {
+                var s = $('#pages_s a.active').attr('rel')-0;
+                if (!s) {
+                    s = 1;
+                }
+                if (e.which == 37) {
+                    s -= 1;
+                    if (s == 1) {
+                        s = 0;
+                    } else if (s < 1) {
+                        return;
+                    }
+                } else {
+                    s += 1;
+                    var last = $('#pages_s').attr('data-count')-0;
+                    if (s > last) {
+                        return;
+                    }
+                }
+                page('news', 's', s);
+                return;
+            }
+        };
+        document.addEventListener('keyup', arr_listener, false);
+    </script>
+    <script type="application/ld+json">
+    [
+        {
+            "@context": "http://schema.org",
+            "@type": "WebSite",
+            "url": "https://escorenews.com/",
+            "potentialAction": {
+                "@type": "SearchAction",
+                "target": "https://escorenews.com/en/search?query={search_term_string}",
+                "query-input": "required name=search_term_string"
+            }
+        }    ]
+    </script>
+</body>
+</html>
