@@ -11,8 +11,9 @@
 | EGamersWorld | `403` on public page; API returned `403` without browser session | Internal blog API observed in browser, but request used session cookies | Do not integrate; browser-session dependent and written permission required |
 | Esports.gg | `403` on `/news/dota-2/` | No article API verified | Unconfirmed; investigate only through normal public endpoints |
 | Dot Esports | `403` on `/dota-2` | No article API verified | Unconfirmed; investigate only through normal public endpoints |
-| EsportNow | `200` on Dota 2 news page and article pages | Main sitemap contains Dota 2 article URLs; news sitemap is empty | Technically promising; obtain permission before automated extraction/reposting |
-| Hawk.live | Previously confirmed technically accessible | No standalone public Terms of Service / content-reuse license confirmed in this review | Technically approved; legal permission pending |
+| EsportNow | `200` on Dota 2 news page and article pages | Main sitemap contains Dota 2 article URLs; news sitemap is empty | Technically promising; written permission required |
+| Hawk.live | Previously confirmed technically accessible | No standalone public Terms of Service / content-reuse license confirmed in this review | Technically accessible; permission not confirmed |
+| Hotspawn | `200` on Dota 2 news listing; 468,550 bytes | Article extraction and public RSS/API not yet verified | Public HTML accessible; written permission required |
 
 A `403` from Source Checker means that the tested request was denied. It does **not** prove that the website is offline or that no public API exists.
 
@@ -161,15 +162,56 @@ Until written approval is received, do not treat Hawk.live as legally cleared fo
 
 ---
 
+
+
+---
+
+## 6. Hotspawn
+
+### URL checked
+
+- Dota 2 news listing: https://www.hotspawn.com/dota2/news
+
+### Technical findings
+
+- Source Checker returned `200`, `text/html; charset=utf-8`.
+- Response size: **468,550 bytes**.
+- Elapsed time: **200 ms**.
+- The page is publicly fetchable without a browser session in this test.
+- This check confirms access to the listing HTML only. Article-field extraction and any public RSS/API endpoint have not yet been verified.
+
+### Terms and reuse assessment
+
+The Hotspawn Terms of Use were reviewed. The Intellectual Property section restricts copying, reproducing, modifying, distributing, transmitting, publishing, or otherwise using site content without prior written consent.
+
+The terms page reviewed was last updated **March 21, 2025**. No general public license for automated extraction, AI translation, or Telegram republication was identified.
+
+A successful public HTML response does not grant content-reuse rights. Linking to the original article and crediting Hotspawn do not, by themselves, replace permission.
+
+### Assessment
+
+Before considering RSSBot integration, obtain written approval that specifically covers:
+
+1. Automated retrieval of Dota 2 headlines and short summaries.
+2. AI-assisted translation into Persian.
+3. Republishing translated summaries in a Telegram channel.
+4. Canonical article links and source attribution.
+5. Any limits on excerpt length, frequency, commercial use, images, or other conditions.
+
+Until that approval is received, do not integrate Hotspawn into production RSSBot.
+
+**Status:** `PUBLIC HTML ACCESSIBLE / WRITTEN PERMISSION REQUIRED`
+
 ## RSSBot integration decision
 
 Do not add any source to production RSSBot solely because its pages are technically fetchable.
 
 1. **EsportNow:** retain as a strong technical candidate, pending written permission and a final check of what fields may be reused.
-2. **Hawk.live:** technically accessible, but obtain written permission or clear published reuse terms before automated extraction and Telegram reposting.
-3. **EGamersWorld:** do not integrate unless the publisher grants permission and provides an approved access method that works without reusing a personal browser session.
-4. **Esports.gg:** leave unconfirmed; only the tested page's `403` is known.
-5. **Dot Esports:** leave unconfirmed; only the tested page's `403` is known.
+2. **Hotspawn:** public listing HTML is fetchable; do not integrate until written permission is obtained.
+3. **Hawk.live:** technically accessible, but obtain written permission or clear published reuse terms before automated extraction and Telegram reposting.
+4. **EGamersWorld:** do not integrate unless the publisher grants permission and provides an approved access method that works without reusing a personal browser session.
+5. **Esports.gg:** leave unconfirmed; only the tested page's `403` is known.
+6. **Dot Esports:** leave unconfirmed; only the tested page's `403` is known.
 
 If permission is granted, prefer the narrowest approved data scope: headline, publication date, a short permitted summary, canonical article URL, and source attribution. Do not republish full article text or images unless explicitly licensed.
 
