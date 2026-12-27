@@ -15,7 +15,7 @@
 | Hawk.live | Previously confirmed technically accessible | No standalone public Terms of Service / content-reuse license confirmed in this review | Technically accessible; permission not confirmed |
 | Hotspawn | `200` on Dota 2 news listing; 468,550 bytes | Article extraction and public RSS/API not yet verified | Public HTML accessible; written permission required |
 | GGScore | `403` on `/en/dota-2/news`; 0 bytes | No separate public news API or feed verified | Tested page denied; API/feed unverified |
-| Strafe | `200` on `/articles/dota2/`; 489,924 bytes; `/news/dota2` returned `308` | Article extraction and public RSS/API not yet verified | Public HTML accessible on corrected path; permission not assessed |
+| Strafe | `200` on `/articles/dota2/`; 489,924 bytes; `/news/dota2` returned `308` | Article extraction and public RSS/API not yet verified | Public HTML accessible; written permission required for RSSBot reuse |
 
 A `403` from Source Checker means that the tested request was denied. It does **not** prove that the website is offline or that no public API exists.
 
@@ -255,11 +255,33 @@ This confirms access to the Dota 2 articles listing HTML only. Article-field ext
 
 ### Terms and reuse assessment
 
-Content-reuse terms and permission have **not yet been assessed** in this audit. Public HTML access does not grant permission to scrape, translate, or republish articles.
+Official Terms of Service reviewed:
 
-Before production RSSBot integration, review the applicable publisher terms and obtain written permission if the terms do not clearly authorize automated retrieval, AI-assisted Persian translation, and Telegram republication.
+- https://www.strafe.com/terms-conditions/
 
-**Status:** `PUBLIC HTML ACCESSIBLE / PERMISSION NOT ASSESSED`
+The Terms identify the provider as **Sidledes AB**, registered in Sweden.
+
+Relevant provisions:
+
+- The access/use right granted by Strafe is limited, non-exclusive, non-transferable, non-sublicensable, and for users' **own private purposes only**.
+- The User Conduct section also limits use to private purposes and excludes commercial use.
+- The Terms state that the limited license to use the Site and Application does not grant a license to copy, modify, reproduce, publicly perform, or otherwise engage in conduct that would infringe third-party intellectual property rights.
+- Intellectual property rights relating to the Services are owned by Strafe, its licensors, or third-party content providers.
+- The explicit scraping/harvesting restriction located in the reviewed Terms concerns personal information about other users. It should not be overstated as an express blanket ban on every form of editorial-content scraping.
+
+### Assessment
+
+The Terms do **not** provide a general license for automated news collection, AI-assisted Persian translation, or republication of Strafe articles in a Telegram channel. The private-use limitation and the absence of a content-reuse license mean that the proposed RSSBot workflow is not cleared.
+
+Before considering integration, obtain written approval from Strafe/Sidledes AB that specifically covers:
+
+1. Automated retrieval of Dota 2 headlines and short summaries.
+2. AI-assisted translation into Persian.
+3. Republishing translated summaries in a Telegram channel.
+4. Canonical article links and source attribution.
+5. Any restrictions on excerpt length, frequency, commercial use, images, or other conditions.
+
+**Status:** `PUBLIC HTML ACCESSIBLE / WRITTEN PERMISSION REQUIRED FOR RSSBOT REUSE`
 
 ## RSSBot integration decision
 
@@ -272,7 +294,7 @@ Do not add any source to production RSSBot solely because its pages are technica
 5. **Esports.gg:** leave unconfirmed; only the tested page's `403` is known.
 6. **Dot Esports:** leave unconfirmed; only the tested page's `403` is known.
 7. **GGScore:** leave unconfirmed; the tested news page returned `403`, and neither a public API/feed nor reuse permission has been verified.
-8. **Strafe:** the `/articles/dota2/` page is publicly fetchable; review content-reuse terms and verify article extraction before considering integration.
+8. **Strafe:** the `/articles/dota2/` page is publicly fetchable, but its Terms limit use to private purposes and do not grant republication rights; obtain written permission before RSSBot integration.
 
 If permission is granted, prefer the narrowest approved data scope: headline, publication date, a short permitted summary, canonical article URL, and source attribution. Do not republish full article text or images unless explicitly licensed.
 
