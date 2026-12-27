@@ -15,6 +15,7 @@
 | Hawk.live | Previously confirmed technically accessible | No standalone public Terms of Service / content-reuse license confirmed in this review | Technically accessible; permission not confirmed |
 | Hotspawn | `200` on Dota 2 news listing; 468,550 bytes | Article extraction and public RSS/API not yet verified | Public HTML accessible; written permission required |
 | GGScore | `403` on `/en/dota-2/news`; 0 bytes | No separate public news API or feed verified | Tested page denied; API/feed unverified |
+| Strafe | `200` on `/articles/dota2/`; 489,924 bytes; `/news/dota2` returned `308` | Article extraction and public RSS/API not yet verified | Public HTML accessible on corrected path; permission not assessed |
 
 A `403` from Source Checker means that the tested request was denied. It does **not** prove that the website is offline or that no public API exists.
 
@@ -230,6 +231,36 @@ The content-reuse terms and permission status have **not yet been assessed**. Do
 
 **Status:** `403 ON TESTED PAGE / API AND PERMISSION UNVERIFIED`
 
+
+
+---
+
+## 8. Strafe
+
+### URLs checked
+
+- Initially tested: https://www.strafe.com/news/dota2
+- Corrected Dota 2 articles page: https://www.strafe.com/articles/dota2/
+
+### Technical findings
+
+| Request | Result |
+|---|---|
+| `/news/dota2` | `308`, JSON, redirect not followed by Source Checker |
+| `/articles/dota2/` | `200`, `text/html; charset=utf-8`, 489,924 bytes, 193 ms |
+
+The `308` response is a redirect, not evidence that Strafe is inaccessible. The corrected articles URL is publicly fetchable in this test.
+
+This confirms access to the Dota 2 articles listing HTML only. Article-field extraction and any public RSS/API endpoint have not yet been verified.
+
+### Terms and reuse assessment
+
+Content-reuse terms and permission have **not yet been assessed** in this audit. Public HTML access does not grant permission to scrape, translate, or republish articles.
+
+Before production RSSBot integration, review the applicable publisher terms and obtain written permission if the terms do not clearly authorize automated retrieval, AI-assisted Persian translation, and Telegram republication.
+
+**Status:** `PUBLIC HTML ACCESSIBLE / PERMISSION NOT ASSESSED`
+
 ## RSSBot integration decision
 
 Do not add any source to production RSSBot solely because its pages are technically fetchable.
@@ -241,6 +272,7 @@ Do not add any source to production RSSBot solely because its pages are technica
 5. **Esports.gg:** leave unconfirmed; only the tested page's `403` is known.
 6. **Dot Esports:** leave unconfirmed; only the tested page's `403` is known.
 7. **GGScore:** leave unconfirmed; the tested news page returned `403`, and neither a public API/feed nor reuse permission has been verified.
+8. **Strafe:** the `/articles/dota2/` page is publicly fetchable; review content-reuse terms and verify article extraction before considering integration.
 
 If permission is granted, prefer the narrowest approved data scope: headline, publication date, a short permitted summary, canonical article URL, and source attribution. Do not republish full article text or images unless explicitly licensed.
 
