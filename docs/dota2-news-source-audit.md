@@ -14,6 +14,7 @@
 | EsportNow | `200` on Dota 2 news page and article pages | Main sitemap contains Dota 2 article URLs; news sitemap is empty | Technically promising; written permission required |
 | Hawk.live | Previously confirmed technically accessible | No standalone public Terms of Service / content-reuse license confirmed in this review | Technically accessible; permission not confirmed |
 | Hotspawn | `200` on Dota 2 news listing; 468,550 bytes | Article extraction and public RSS/API not yet verified | Public HTML accessible; written permission required |
+| GGScore | `403` on `/en/dota-2/news`; 0 bytes | No separate public news API or feed verified | Tested page denied; API/feed unverified |
 
 A `403` from Source Checker means that the tested request was denied. It does **not** prove that the website is offline or that no public API exists.
 
@@ -202,6 +203,33 @@ Until that approval is received, do not integrate Hotspawn into production RSSBo
 
 **Status:** `PUBLIC HTML ACCESSIBLE / WRITTEN PERMISSION REQUIRED`
 
+
+
+---
+
+## 7. GGScore
+
+### URL checked
+
+- Dota 2 news listing: https://ggscore.com/en/dota-2/news
+
+### Technical findings
+
+- Source Checker returned `403`, `text/html; charset=UTF-8`.
+- Response body: **0 bytes**.
+- Elapsed time: **23 ms**.
+- No separate public news API, RSS feed, or unauthenticated article endpoint has been verified in this investigation.
+
+### Assessment
+
+The confirmed result applies only to the tested news-listing URL and request. It does not establish that the entire website is unavailable or that no other normal public endpoint exists.
+
+Do not attempt to bypass access controls or reuse personal browser/session credentials. Any future investigation should be limited to documented or normally accessible public endpoints.
+
+The content-reuse terms and permission status have **not yet been assessed**. Do not treat technical access, if another endpoint is later found, as permission to scrape, translate, or republish articles.
+
+**Status:** `403 ON TESTED PAGE / API AND PERMISSION UNVERIFIED`
+
 ## RSSBot integration decision
 
 Do not add any source to production RSSBot solely because its pages are technically fetchable.
@@ -212,6 +240,7 @@ Do not add any source to production RSSBot solely because its pages are technica
 4. **EGamersWorld:** do not integrate unless the publisher grants permission and provides an approved access method that works without reusing a personal browser session.
 5. **Esports.gg:** leave unconfirmed; only the tested page's `403` is known.
 6. **Dot Esports:** leave unconfirmed; only the tested page's `403` is known.
+7. **GGScore:** leave unconfirmed; the tested news page returned `403`, and neither a public API/feed nor reuse permission has been verified.
 
 If permission is granted, prefer the narrowest approved data scope: headline, publication date, a short permitted summary, canonical article URL, and source attribution. Do not republish full article text or images unless explicitly licensed.
 
