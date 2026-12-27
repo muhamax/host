@@ -16,6 +16,7 @@
 | Hotspawn | `200` on Dota 2 news listing; 468,550 bytes | Article extraction and public RSS/API not yet verified | Public HTML accessible; written permission required |
 | GGScore | `403` on `/en/dota-2/news`; 0 bytes | No separate public news API or feed verified | Tested page denied; API/feed unverified |
 | Strafe | `200` on `/articles/dota2/`; 489,924 bytes; `/news/dota2` returned `308` | Article extraction and public RSS/API not yet verified | Public HTML accessible; written permission required for RSSBot reuse |
+| BLAST | `200` on `/dota/news`; 173,414 bytes; Source Checker classified response as bot challenge/CAPTCHA | No public RSS/API verified | Challenge-classified response; content access and reuse permission unconfirmed |
 
 A `403` from Source Checker means that the tested request was denied. It does **not** prove that the website is offline or that no public API exists.
 
@@ -310,3 +311,54 @@ If permission is granted, prefer the narrowest approved data scope: headline, pu
 ## Related repository artifact
 
 - `checker.txt` — sitemap snapshot used to identify EsportNow article URLs.
+
+
+---
+
+## 9. BLAST
+
+### URL checked
+
+- Dota 2 news listing: https://blast.tv/dota/news
+
+### Technical findings
+
+Source Checker returned:
+
+| Field | Result |
+|---|---|
+| HTTP status | `200` |
+| Content type | `text/html; charset=utf-8` |
+| Response size | **173,414 bytes** |
+| Elapsed time | **21 ms** |
+| Classification | `bot_challenge_or_captcha` |
+
+Although the server returned HTTP `200`, Source Checker classified the HTML response as a bot challenge or CAPTCHA. Therefore, the status code alone must not be interpreted as confirmation that the editorial news content is available for normal automated extraction.
+
+No public RSS feed or unauthenticated news API was verified in this check.
+
+### Terms and reuse assessment
+
+The official BLAST Terms and Conditions were reviewed:
+
+- https://blast.tv/terms-conditions/
+
+The terms reserve intellectual-property rights in the website and its content to BLAST and/or relevant rights holders. The reviewed terms do not grant a general license for automated news extraction, AI-assisted Persian translation, or republication of editorial content in a Telegram channel.
+
+A separate BLAST SLAM content/production guide concerns audiovisual event content; it is not a general permission to reuse written news articles.
+
+No explicit public license or written permission covering the proposed RSSBot workflow was confirmed.
+
+### Assessment
+
+Do not attempt to bypass the bot challenge or use personal browser/session credentials. The current test establishes only that the URL returned an HTTP response that was classified as a challenge; it does not establish usable article access.
+
+Before considering integration, obtain written approval that specifically covers:
+
+1. An approved method for automated retrieval of Dota 2 headlines and short summaries.
+2. AI-assisted translation into Persian.
+3. Republishing translated summaries in a Telegram channel.
+4. Canonical article links and source attribution.
+5. Any restrictions on excerpt length, frequency, commercial use, images, or other conditions.
+
+**Status:** `CHALLENGE-CLASSIFIED HTTP 200 / PUBLIC FEED OR API UNVERIFIED / WRITTEN PERMISSION REQUIRED`
